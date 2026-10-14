@@ -44,7 +44,7 @@ http://152.231.29.139:8000/play/a0jz/index.m3u8
 http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13779.ts
 
 #EXTINF:-1 group-title="TV", RCN HD 
-http://190.61.42.218:9000/play/a0a2/index.m3u8
+http://181.78.211.244:8005/play/a0ak/index.m3u8
 
 #EXTINF:-1 group-title="TV", RCN HD OP1
 http://181.79.87.130:8000/play/a0et/index.m3u8
@@ -132,6 +132,21 @@ https://cdamix.streaming.ws/mixmusic/live/playlist.m3u8
 
 #EXTINF:-1 group-title="Retro", RETROPLUS 2
 https://scl.edge.grupoz.cl/retroplustvdos/live/chunklist_w349133620.m3u8
+
+#EXTINF:-1 group-title="Retro", AUTO FANTASTICO 24/7
+http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/575631.ts
+
+#EXTINF:-1 group-title="Retro", LOS MAGNIFICOS 24/7
+http://starlatino.tv:8880/live/Claudia_44/4XrbaXCMNh7G/526450.m3u8
+
+#EXTINF:-1 group-title="Retro", MACGIVER 24/7
+http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/615841.ts
+
+#EXTINF:-1 group-title="Retro", CHAVO DEL OCHO 24/7
+http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/783521.ts
+
+#EXTINF:-1 group-title="Retro", INSPECTOR GADGET 24/7
+http://starlatino.tv:8880/live/Claudia_44/4XrbaXCMNh7G/526515.m3u8
 
 #EXTINF:-1 group-title="CINE", CINE PREMIUM
 http://181.78.12.119:16123/play/ch49/index.m3u8
