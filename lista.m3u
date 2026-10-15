@@ -70,9 +70,6 @@ http://181.78.8.199:8000/play/a0d2/index.m3u8
 #EXTINF:-1 group-title="TV", CITY TV
 http://186.148.175.138:8000/play/a075
 
-#EXTINF:-1 group-title="TV", EL TIEMPO TV
-http://190.61.46.92:8009/play/a0fo/index.m3u8
-
 #EXTINF:-1 group-title="Colombia", RED+
 https://inforedvos.lcdn.claro.net.co/Content/HLS_HLS_DIR/Live/channel(REDMASHDWEB)/master.m3u8
 
@@ -84,9 +81,6 @@ https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/chunklis
 
 #EXTINF:-1 group-title="TV", CRISTOVISION
 http://181.78.12.119:16123/play/ch39/index.m3u8
-
-#EXTINF:-1 group-title="TV", AGRO TV
-http://205.235.6.29:8000/play/a0xe/index.m3u8?hls
 
 #EXTINF:-1 group-title="TV", TELEQUINDIO
 https://live20.bozztv.com/akamaissh101/ssh101/telequindio/chunks.m3u8
@@ -106,14 +100,8 @@ http://181.78.12.119:16123/play/ch15/index.m3u8
 #EXTINF:-1 group-title="MUSICA", LA CANTINA RADIO TV
 https://live.amelbatv.co:81/cantinaradiotv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 group-title="MUSICA", FIESTA TV
-https://panelvideo1.intermediahost.co:3286/live/ruzfpkqklive.m3u8
-
 #EXTINF:-1 group-title="MUSICA", RUMBA TV
 http://181.78.211.244:8005/play/a0a1/index.m3u8
-
-#EXTINF:-1 group-title="TV", SURAM TV
-https://us.streaminghd.cl/suramtv/index.m3u8
 
 #EXTINF:-1 group-title="MUSICA", SON POPULAR
 https://hvtraficonew.ddns.net/pastocnc7/cnc7/playlist.m3u8
@@ -121,17 +109,11 @@ https://hvtraficonew.ddns.net/pastocnc7/cnc7/playlist.m3u8
 #EXTINF:-1 group-title="MUSICA", MI MUSICA ROMANTICA
 http://181.78.12.119:16123/play/ch54/index.m3u8
 
-#EXTINF:-1 group-title="Música", PLANCHA TV
-https://59ef525c24caa.streamlock.net/vmtv/soyplancha/plalist.m3u8
-
 #EXTINF:-1 group-title="MUSICA", REGGAETON
 http://181.78.12.119:16123/play/ch53
 
 #EXTINF:-1 group-title="MUSICA",  MIX MUSIC CHANNEL
 https://cdamix.streaming.ws/mixmusic/live/playlist.m3u8
-
-#EXTINF:-1 group-title="Retro", RETROPLUS 2
-https://scl.edge.grupoz.cl/retroplustvdos/live/chunklist_w349133620.m3u8
 
 #EXTINF:-1 group-title="Retro", AUTO FANTASTICO 24/7
 http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/575631.ts
@@ -187,9 +169,6 @@ http://181.78.79.131:8000/play/a0q2
 #EXTINF:-1 group-title="CINE", WARNER HD
 http://181.78.79.131:8000/play/a0pz
 
-#EXTINF:-1 group-title="CINE", SONY ONE CINEMA
-https://spt-sonyonecomedias-mx.tcl.wurl.tv/4300.m3u8
-
 #EXTINF:-1 group-title="CINE", SONY CINE
 https://a-cdn.klowdtv.com/803B48A/a-klowdtv.com/live1/cine_720p/chunks.m3u8
 
@@ -213,9 +192,6 @@ http://181.78.79.131:8000/play/a0q0
 
 #EXTINF:-1 group-title="TV", CINECANAL
 http://181.78.79.131:8000/play/a0pp
-
-#EXTINF:-1 group-title="TV", DHE
-http://181.78.79.131:8000/play/a0qv
 
 #EXTINF:-1 group-title="TV", COMEDY CENTRAL
 http://181.78.79.131:8000/play/a0mu
@@ -292,29 +268,14 @@ http://38.137.192.250:8000/play/a00i
 #EXTINF:-1 group-title="Documentales", LOVE THEPLANET
 https://amg01821-lovetvchannels-lovetheplanetsp-tivify-tivify-vycsr.amagi.tv/1080p/index.m3u8
 
-#EXTINF:-1 group-title="Documentales", HISTORY HD
-http://190.108.83.69:8000/play/a0b6/index.m3u8
-
-#EXTINF:-1 group-title="Documentales", HISTORY  OP1
-http://190.108.83.69:8000/play/a0b6/index.m3u8
-
 #EXTINF:-1 group-title="Documentales", HISTORY 2
 http://181.78.12.119:16123/play/a0da/index.m3u8
 
 #EXTINF:-1 group-title="Documentales", National Geographic HD
 http://138.121.15.230:9002/NAT-GEO/index.m3u8
 
-#EXTINF:-1 group-title="Documentales", National Geographic HD OP1
-http://45.162.193.35/NATGEO/index.m3u8
-
-#EXTINF:-1 group-title="TV", TV SAMANIEGO
-https://movil.ejeserver.com/live/canal4tv.m3u8
-
 #EXTINF:-1 group-title="Colombia", HUILA TV
 https://server.asilivehd.com:3333/live/huilatvlive.m3u8
-
-#EXTINF:-1 group-title="Colombia", CABLE SUR FLORENCIA 
-https://tvlatina.live:1936/8025/8025/playlist.m3u8
 
 #EXTINF:-1 group-title="Colombia", BUM TELEVISIÓN
 https://movil.ejeserver.com/live/visiondorada.m3u8
