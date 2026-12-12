@@ -8,10 +8,7 @@ http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13773.ts
 http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13774.ts
 
 #EXTINF:-1 group-title="Noticias", NTN24
-http://181.78.12.119:16123/play/ch80/index.m3u8
-
-#EXTINF:-1 group-title="Noticias", NTN24 OP2
- http://181.78.8.199:8000/play/a0a6/index.m3u8
+https://stream1.bitred.cl/ntn24/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Radio", BLU RADIO
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
@@ -62,7 +59,7 @@ http://181.78.14.26:4000/play/a07m/index.m3u8
 http://181.78.12.119:16123/play/a0aq/index.m3u8
 
 #EXTINF:-1 group-title="TV", RCN NUESTRA TELE OP1
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13783.ts
+https://stream1.bitred.cl/nuestra-tele/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="TV", CANAL CONGRESO
 http://181.78.8.199:8000/play/a0d2/index.m3u8
