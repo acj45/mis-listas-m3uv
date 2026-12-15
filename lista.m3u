@@ -1,23 +1,20 @@
 
 #EXTM3U
 
-#EXTINF:-1 group-title="TV", CANAL UNO SD
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13773.ts
-
-#EXTINF:-1 group-title="TV", CANAL UNO HD
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13774.ts
+#EXTINF:-1 group-title="TV", CANAL UNO 
+https://cdnbarinas.tvzamora.com/canaluno/tracks-v1a1/mono.ts.m3u8
 
 #EXTINF:-1 group-title="Noticias", NTN24
 https://stream1.bitred.cl/ntn24/tracks-v1a1/mono.ts.m3u8
+
+#EXTINF:-1 group-title="Noticias", RCN
+https://jmp2.uk/plu-67d9b0ebc290c9499046e88f.m3u8
 
 #EXTINF:-1 group-title="Radio", BLU RADIO
 https://mdstrm.com/live-stream-playlist/58d1921a72e2b22e2905e493.m3u8
 
 #EXTINF:-1 group-title="TV", CANAL CAPITAL
 https://mdstrm.com/live-stream-playlist/6952dc88cb62083467eb6ab4.m3u8
-
-#EXTINF:-1 group-title="TV", CINE DIOS
-https://canal.mediaserver.com.co/live/cinedios.m3u8
 
 #EXTINF:-1 group-title="TV", ALPAVISION NEIVA
 https://stmv1.voxtvhd.com.br/alpavision/alpavision/playlist.m3u8
@@ -76,9 +73,6 @@ https://streaming.rtvc.gov.co/TV_CanalInstitucional_live/smil:live.smil/chunklis
 #EXTINF:-1 group-title="TV", CRISTOVISION
 http://181.78.12.119:16123/play/ch39/index.m3u8
 
-#EXTINF:-1 group-title="TV", TELEQUINDIO
-https://live20.bozztv.com/akamaissh101/ssh101/telequindio/chunks.m3u8
-
 #EXTINF:-1 group-title="Música", TELENOSTALGIA
 http://181.78.211.244:8005/play/a06y/index.m3u8
 
@@ -109,21 +103,6 @@ http://181.78.12.119:16123/play/ch53
 #EXTINF:-1 group-title="MUSICA",  MIX MUSIC CHANNEL
 https://cdamix.streaming.ws/mixmusic/live/playlist.m3u8
 
-#EXTINF:-1 group-title="Retro", AUTO FANTASTICO 24/7
-http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/575631.ts
-
-#EXTINF:-1 group-title="Retro", LOS MAGNIFICOS 24/7
-http://starlatino.tv:8880/live/Claudia_44/4XrbaXCMNh7G/526450.m3u8
-
-#EXTINF:-1 group-title="Retro", MACGIVER 24/7
-http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/615841.ts
-
-#EXTINF:-1 group-title="Retro", CHAVO DEL OCHO 24/7
-http://avefenixtv.com/live/arielprimousaamigo1/SnG8ZBa9jh/783521.ts
-
-#EXTINF:-1 group-title="Retro", INSPECTOR GADGET 24/7
-http://starlatino.tv:8880/live/Claudia_44/4XrbaXCMNh7G/526515.m3u8
-
 #EXTINF:-1 group-title="CINE", CINE PREMIUM
 http://181.78.12.119:16123/play/ch49/index.m3u8
 
@@ -132,15 +111,6 @@ http://181.78.12.119:16123/play/ch52/index.m3u8
 
 #EXTINF:-1 group-title="CINE", NITRO HD
 http://205.235.6.29:8000/play/a0xw/index.m3u8?hls
-
-#EXTINF:-1 group-title="CINE", FMH MOVIES
-http://38.210.3.64:8090/play/a0gl/index.m3u8
-
-#EXTINF:-1 group-title="CINE", FMH FAMILY
-http://38.210.3.64:8090/play/a0gj/index.m3u8
-
-#EXTINF:-1 group-title="CINE", FMH KIDS
-http://38.210.3.64:8090/play/a0gk/index.m3u8
 
 #EXTINF:-1 group-title="CINE", RUN:TIME
 https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
@@ -201,27 +171,6 @@ http://38.137.192.250:8000/play/okok
 
 #EXTINF:-1 group-title="CINE", CVM SERIES
 http://38.137.192.250:8000/play/cvmseries
-
-#EXTINF:-1 group-title="DEPORTE", DSPORTS HD
-http://38.210.3.64:8090/play/a0p5/index.m3u8
-
-#EXTINF:-1 group-title="DEPORTE", DSPORTS OP 1
-http://190.117.20.37:8000/play/a08d/index.m3u
-
-#EXTINF:-1 group-title="DEPORTE", DSPORTS OP3
-http://45.186.254.75:8000/play/a0en/index.m3u8
-
-#EXTINF:-1 group-title="DEPORTE", DSPORTS+ OP1
-http://38.210.3.64:8090/play/a0p6/index.m3u8
-
-#EXTINF:-1 group-title="DEPORTE", WIN SPORTS+
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13770.ts
-
-#EXTINF:-1 group-title="DEPORTE", WIN SPORTS+ OP1
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13771.ts
-
-#EXTINF:-1 group-title="DEPORTE", WIN SPORTS+ OP2
-http://cloudtvserviceplatinum.site/live/ConsueloMolina11/W9C7EQYxsM/13772.ts
 
 #EXTINF:-1 group-title="DEPORTE", ESPN HD 1
 http://181.78.79.131:8000/play/a0s7
